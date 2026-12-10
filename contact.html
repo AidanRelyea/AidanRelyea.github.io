@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Aidan Relyea</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <span class="logo" role="img" aria-label="Logo placeholder"></span>
+  <a href="index.html">Aidan Relyea</a>
+  <a href="about.html">About Me</a>
+  <a href="experience.html">Experience</a>
+  <details id="menu">
+    <summary>Portfolio</summary>
+    <ul>
+      <li><a href="clock.html">Clock</a></li>
+      <li><a href="screwdriver-set.html">Screwdriver Set</a></li>
+      <li><a href="cnc-coaster.html">CNC Coaster</a></li>
+      <li><a href="gdt.html">GD&amp;T</a></li>
+      <li><a href="autonomous-crane.html">Autonomous Crane</a></li>
+      <li><a href="woodworking.html">Woodworking</a></li>
+    </ul>
+  </details>
+  <a href="contact.html" aria-current="page">Contact</a>
+</nav>
+<main>
+<article class="page">
+<div class="wrap contact">
+<h1>Contact</h1>
+<p class="lead">Email: your email here<br>Phone: your phone number here</p>
+<form id="form">
+  <label>Name<input name="who" required></label>
+  <label>Your email<input name="from" type="email" required></label>
+  <label>Message<textarea name="msg" rows="5" required></textarea></label>
+  <button type="button" id="send">Send message</button>
+</form>
+<p id="status" role="status"></p>
+</div>
+</article>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
