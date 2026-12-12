@@ -114,7 +114,11 @@ main {
     background: var(--gold);
     color: #17201a
 }
-
+.logo {
+    width: auto;
+    height: 24px;
+    border: 0;
+}
 h1,
 h2 {
     font-size: clamp(40px, 7vw, 68px);
@@ -508,4 +512,59 @@ article.page {
 
 .ph.fade {
     max-width: 60%;
+}
+
+.hero.name {
+    min-height: 100vh;
+}
+
+.ph.bg img {
+    object-position: center 57.5%;
+}
+
+.ph.fade {
+    display: block;
+    aspect-ratio: auto;
+    min-height: 140px;
+    background: none;
+    color: inherit;
+    -webkit-mask-image:
+        linear-gradient(to right, transparent, #000 100px, #000 calc(100% - 100px), transparent),
+        linear-gradient(to bottom, transparent, #000 100px, #000 calc(100% - 100px), transparent);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent, #000 100px, #000 calc(100% - 100px), transparent),
+        linear-gradient(to bottom, transparent, #000 100px, #000 calc(100% - 100px), transparent);
+    mask-composite: intersect;
+}
+
+.ph.fade img {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.ph.wide,
+.row .ph {
+    aspect-ratio: auto;
+}
+
+.ph.wide img,
+.row .ph img {
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.ph.wide:not(:has(img)),
+.row .ph:not(:has(img)) {
+    min-height: 200px;
+}
+
+.card ul {
+    margin-top: 18px;
+    padding-left: 20px;
+    color: var(--soft);
 }
