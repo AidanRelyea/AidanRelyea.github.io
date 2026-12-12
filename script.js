@@ -12,5 +12,5 @@ if (send) send.addEventListener("click", () => {
   if (!f.reportValidity()) return;
   if (!EMAIL) { out.textContent = "This form isn’t connected to an email address yet, so nothing was sent."; return; }
   const body = encodeURIComponent(v.msg.value + "\n\nFrom: " + v.who.value + " (" + v.from.value + ")");
-  out.innerHTML = `<a href="mailto:${EMAIL}?subject=Website%20message&body=${body}">Open in your email app to send</a>`;
+  out.innerHTML = `<a href="mailto:${Relyea.Aidan@gmail.com}?subject=Website%20message&body=${body}">Open in your email app to send</a>`;
 });
